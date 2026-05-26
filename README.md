@@ -3,6 +3,8 @@
 > Bot Telegram conversationnel basé sur LLM qui génère des analyses 
 > psychologiques personnalisées en 3 langues (RU/FR/EN).
 
+🤖 **Essayer le bot :** [@MapToSelfBot](https://t.me/MapToSelfBot)
+
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-green.svg)](https://openai.com/)
 [![License](https://img.shields.io/badge/license-Proprietary-red.svg)]()
