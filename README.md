@@ -38,7 +38,8 @@ infrastructure, design des flux utilisateurs, conformité légale.
 
 ### Exemple de profil avec limites bêta
 
-<img width="453" height="673" alt="Снимок экрана — 2026-06-05 в 10 33 41" src="https://github.com/user-attachments/assets/16bd4802-43a9-47ba-a457-ae6d3e0e0d48" />
+<img width="453" height="673" alt="Снимок экрана — 2026-06-05 в 10 33 41" src="https://github.com/user-attachments/assets/50455df7-d4e0-4217-a079-817159635228" />
+
 
 ### Conversation libre
 
