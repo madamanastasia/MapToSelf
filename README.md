@@ -1,3 +1,4 @@
+<img width="453" height="673" alt="Снимок экрана — 2026-06-05 в 10 33 41" src="https://github.com/user-attachments/assets/a3a9e17f-63f8-424d-8b16-950e26ea65c2" />
 # 🌙 MapToSelf
 
 > Bot Telegram conversationnel basé sur LLM qui génère des analyses 
@@ -36,6 +37,8 @@ infrastructure, design des flux utilisateurs, conformité légale.
 <img width="450" height="666" alt="Снимок экрана — 2026-06-05 в 10 34 53" src="https://github.com/user-attachments/assets/b6e50cdb-2358-4334-9c44-34310230590b" />
 
 ### Exemple d'analyse
+
+<img width="453" height="673" alt="Снимок экрана — 2026-06-05 в 10 33 41" src="https://github.com/user-attachments/assets/16bd4802-43a9-47ba-a457-ae6d3e0e0d48" />
 
 <img width="312" height="293" alt="Снимок экрана — 2026-06-05 в 10 25 05" src="https://github.com/user-attachments/assets/d5a4e6d8-1155-409d-bf69-46eb31d3afa7" />
 
