@@ -32,13 +32,17 @@ infrastructure, design des flux utilisateurs, conformité légale.
 ## 🖼️ Aperçu
 
 ### Écran d'accueil
-![Écran d'accueil](<img width="450" height="666" alt="Снимок экрана — 2026-06-05 в 10 34 53" src="https://github.com/user-attachments/assets/b6e50cdb-2358-4334-9c44-34310230590b" />
+
+<img width="450" height="666" alt="Снимок экрана — 2026-06-05 в 10 34 53" src="https://github.com/user-attachments/assets/b6e50cdb-2358-4334-9c44-34310230590b" />
 
 ### Exemple d'analyse
-![Exemple d'analyse](docs/screenshots/analysis.png)
+
+<img width="312" height="293" alt="Снимок экрана — 2026-06-05 в 10 25 05" src="https://github.com/user-attachments/assets/d5a4e6d8-1155-409d-bf69-46eb31d3afa7" />
 
 ### Conversation libre
-![Conversation](docs/screenshots/chat.png)
+
+<img width="637" height="427" alt="Снимок экрана — 2026-06-05 в 10 28 33" src="https://github.com/user-attachments/assets/68568b53-160a-46b0-9976-62e446af9be3" />
+
 
 ## 🏗️ Architecture
 
