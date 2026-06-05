@@ -32,7 +32,7 @@ infrastructure, design des flux utilisateurs, conformité légale.
 ## 🖼️ Aperçu
 
 ### Écran d'accueil
-![Écran d'accueil](docs/screenshots/welcome.png)
+![Écran d'accueil](<img width="450" height="666" alt="Снимок экрана — 2026-06-05 в 10 34 53" src="https://github.com/user-attachments/assets/b6e50cdb-2358-4334-9c44-34310230590b" />
 
 ### Exemple d'analyse
 ![Exemple d'analyse](docs/screenshots/analysis.png)
