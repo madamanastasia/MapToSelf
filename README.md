@@ -40,6 +40,10 @@ infrastructure, design des flux utilisateurs, conformité légale.
 
 <img width="453" height="673" alt="Снимок экрана — 2026-06-05 в 10 33 41" src="https://github.com/user-attachments/assets/50455df7-d4e0-4217-a079-817159635228" />
 
+### Exemple d'analyse
+
+<img width="312" height="293" alt="Снимок экрана — 2026-06-05 в 10 25 05" src="https://github.com/user-attachments/assets/ffefa088-4226-4a3e-9a93-bafbf8be8718" />
+
 
 ### Conversation libre
 
