@@ -6,6 +6,9 @@
 
 🤖 **Essayer le bot :** [@MapToSelfBot](https://t.me/MapToSelfBot)
 
+
+**Voir le dashboard en ligne sur Hugging Face :** (https://huggingface.co/spaces/Anabeldg/MapToSelf_Dashboard)
+
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-green.svg)](https://openai.com/)
 [![License](https://img.shields.io/badge/license-Proprietary-red.svg)]()
@@ -87,7 +90,7 @@ infrastructure, design des flux utilisateurs, conformité légale.
 | Catégorie | Technologies |
 |-----------|--------------|
 | **Backend** | Python 3.11, python-telegram-bot |
-| **LLM** | OpenAI API (GPT-4o, GPT-4o-mini) via proxy GPTunnel |
+| **LLM** | OpenAI API (GPT-4o, GPT-4o-mini) |
 | **Calculs** | Swiss Ephemeris (pyswisseph) |
 | **Géocodage** | OpenStreetMap Nominatim |
 | **Base de données** | SQLite |
