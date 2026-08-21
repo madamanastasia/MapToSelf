@@ -2,7 +2,7 @@
 # 🌙 MapToSelf
 
 > Bot Telegram conversationnel basé sur LLM qui génère des analyses 
-> psychologiques personnalisées en 3 langues (RU/FR/EN).
+> astrologiques personnalisées en 3 langues (RU/FR/EN).
 
 🤖 **Essayer le bot :** [@MapToSelfBot](https://t.me/MapToSelfBot)
 
